@@ -1,0 +1,36 @@
+// key: [uz, ru, en]
+const DICT = {
+home:['Bosh sahifa','Главная','Home'],generator:['Kod generatori','Генератор кода','Code Generator'],bug:['Xato topuvchi','Поиск ошибок','Bug Finder'],
+explain:['Kod tushuntiruvchi','Объяснение кода','Code Explainer'],optimize:['Kod optimizatori','Оптимизатор','Code Optimizer'],chat:['AI chat','AI чат','AI Chat'],
+review:['Kod tahlili','Ревью кода','Code Review'],editor:['Onlayn muharrir','Онлайн редактор','Online Editor'],formatter:['Formatlash','Форматирование','Formatter'],
+converter:['Konverter','Конвертер','Converter'],projects:['Loyihalarim','Мои проекты','My Projects'],settings:['Sozlamalar','Настройки','Settings'],about:['Loyiha haqida','О проекте','About'],
+title:['Sizning AI kod yordamchingiz','Ваш AI помощник по коду','Your AI Coding Assistant'],
+sub:['CodeGenius bilan yaxshiroq kod yozing, xatolarni tezroq tuzating va ajoyib loyihalar yarating.','Пишите лучший код, быстрее исправляйте ошибки и создавайте проекты с CodeGenius.','Write better code, fix bugs faster, and build amazing projects with CodeGenius.'],
+start:['Kod yozishni boshlash','Начать кодить','Start Coding'],explore:['Imkoniyatlar','Возможности','Explore Features'],
+how:['Qanday ishlaydi','Как это работает','How It Works'],
+how_t:['Vositani tanlang, kod yoki so‘rov kiriting, natijani nusxalang yoki muharrirda ishga tushiring.','Выберите инструмент, введите код или запрос, скопируйте результат или запустите в редакторе.','Pick a tool, enter code or a request, then copy the result or run it in the editor.'],
+langs:['Qo‘llanadigan tillar','Поддерживаемые языки','Supported languages'],why:['Nega CodeGenius?','Почему CodeGenius?','Why CodeGenius?'],
+why_t:['Bepul, ro‘yxatdan o‘tish yo‘q, loyihalar brauzeringizda saqlanadi.','Бесплатно, без регистрации, проекты хранятся в вашем браузере.','Free, no registration, projects stay in your browser.'],
+faq:['Ko‘p so‘raladigan savollar','Частые вопросы','FAQ'],faq_q:['AI internetsiz ishlaydimi?','Работает ли AI без интернета?','Does the AI work offline?'],
+faq_a:['To‘liq AI uchun Sozlamalarda model ulang (masalan, lokal Ollama). Modelsiz faqat oddiy tekshiruvlar ishlaydi.','Для полного AI подключите модель в настройках (например, локальную Ollama). Без неё работают только базовые проверки.','Connect a model in Settings (e.g. local Ollama) for full AI. Without it only basic checks work.'],
+run:['Bajarish','Выполнить','Run'],copy:['Nusxalash','Копировать','Copy'],download:['Yuklab olish','Скачать','Download'],clear:['Tozalash','Очистить','Clear'],again:['Qayta yaratish','Повторить','Regenerate'],
+toed:['Muharrirda ochish','Открыть в редакторе','Open in editor'],input:['Kod yoki so‘rovni kiriting…','Введите код или запрос…','Enter code or a request…'],
+wait:['Ishlanmoqda…','Обработка…','Working…'],copied:['Nusxalandi','Скопировано','Copied'],saved:['Saqlandi','Сохранено','Saved'],empty:['Avval matn kiriting','Сначала введите текст','Enter some input first'],
+local:['AI ulanmagan: oddiy lokal natija.','AI не подключён: базовый локальный результат.','No AI connected: basic local result.'],
+nomodel:['Bu amal uchun AI model kerak. Sozlamalarda ulang.','Для этого нужна AI модель. Подключите в настройках.','This needs an AI model. Connect one in Settings.'],
+fail:['AI so‘rovi bajarilmadi','Ошибка запроса к AI','AI request failed'],ok:['Sintaksis xatosi topilmadi','Синтаксических ошибок не найдено','No syntax errors found'],
+serr:['Aniqlangan xato','Обнаруженная ошибка','Detected error'],lines:['Qatorlar','Строки','Lines'],funcs:['Funksiyalar','Функции','Functions'],loops:['Sikllar','Циклы','Loops'],score:['O‘qilishi (taxminiy)','Читаемость (оценка)','Readability (estimate)'],
+nosec:['Avtomatik tahlil xavfsizlikni kafolatlamaydi.','Автоматическая проверка не гарантирует безопасность.','Automated review does not guarantee security.'],
+newchat:['Yangi suhbat','Новый диалог','New conversation'],send:['Yuborish','Отправить','Send'],you:['Siz','Вы','You'],
+auto:['Avto yangilash','Автообновление','Auto update'],reset:['Qayta boshlash','Сброс','Reset'],save:['Saqlash','Сохранить','Save'],full:['To‘liq ekran','Полный экран','Fullscreen'],
+indent:['Chekinish','Отступ','Indent'],format:['Formatlash','Форматировать','Format'],convert:['O‘girish','Конвертировать','Convert'],
+create:['Yangi loyiha','Новый проект','New project'],open:['Ochish','Открыть','Open'],rename:['Nomlash','Переименовать','Rename'],dup:['Nusxa olish','Дублировать','Duplicate'],del:['O‘chirish','Удалить','Delete'],
+sure:['Butunlay o‘chirilsinmi?','Удалить безвозвратно?','Delete permanently?'],name:['Loyiha nomi','Название проекта','Project name'],export:['Eksport','Экспорт','Export'],import:['Import','Импорт','Import'],none:['Hali loyiha yo‘q. Yangisini yarating.','Проектов пока нет. Создайте новый.','No projects yet. Create one.'],
+endpoint:['API manzili (OpenAI formatida)','Адрес API (формат OpenAI)','API endpoint (OpenAI format)'],model:['Model nomi','Название модели','Model name'],
+keyn:['API kalitini bu yerga yozmang. Kalit proxy serverda turadi (README).','Не вводите API ключ здесь. Ключ хранится на прокси (README).','Never put an API key here. Keep it on the proxy (README).'],
+privacy:['Maxfiylik: loyihalar brauzerda qoladi. AI ulansa, kiritilgan kod siz tanlagan serverga yuboriladi.','Конфиденциальность: проекты остаются в браузере. При подключённом AI код отправляется на выбранный вами сервер.','Privacy: projects stay in your browser. With AI connected, your input is sent to the server you chose.'],
+terms:['Foydalanish shartlari: xizmat kafolatsiz beriladi; natijalarni tekshirib ishlating.','Условия: сервис предоставляется без гарантий; проверяйте результаты.','Terms: provided without warranty; verify all results.'],
+storage:['Saqlab bo‘lmadi: brauzer xotirasi yopiq yoki to‘lgan','Не удалось сохранить: хранилище недоступно или заполнено','Could not save: storage is blocked or full']
+};
+let LANG = 0;
+const T = k => DICT[k][LANG];
